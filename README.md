@@ -1,2 +1,15 @@
-# CyberSecurity-Module-1
-Cyber Security Foundation Module 1 assignment covering the CIA Triad, threats, vulnerabilities, risks, ethical hacking, and responsible disclosure.
+# Cyber Security Module 1
+
+This repository contains my Module 1 Assignment for Cyber Security Foundation
+
+## Contents
+
+- CIA Triad
+- Threat, Vulnerability and Risk
+- Digital Assets
+- Recent Cyber Attack
+- Ethical Hacking
+- Responsible Disclosure
+
+Author:
+GOLLAPUDI KEERTHI PRIYA
