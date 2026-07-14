@@ -1,15 +1,21 @@
-# Cyber Security Module 1
+# Cyber Security – Module 1
 
-This repository contains my Module 1 Assignment for Cyber Security Foundation
+This repository contains my **Module 1 Assignment** for the **Cyber Security Foundation** course. It covers the core concepts of cybersecurity, including information security principles, common cyber threats, digital asset protection, ethical hacking practices, and responsible vulnerability disclosure.
 
-## Contents
+## Topics Covered
 
-- CIA Triad
-- Threat, Vulnerability and Risk
-- Digital Assets
-- Recent Cyber Attack
-- Ethical Hacking
-- Responsible Disclosure
+* CIA Triad (Confidentiality, Integrity, and Availability)
+* Threat, Vulnerability, and Risk
+* Digital Assets in a College
+* Recent Cyber Attack Case Study
+* Ethical Hacking
+* Legal Boundaries in Cybersecurity
+* Responsible Disclosure
+* References
 
-Author:
-GOLLAPUDI KEERTHI PRIYA
+## Objective
+
+The purpose of this assignment is to understand the basic principles of cybersecurity, identify common security risks, learn about ethical hacking and responsible disclosure, and explore real-world cyber incidents.
+
+**Author:**
+**GOLLAPUDI KEERTHI PRIYA**
